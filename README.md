@@ -49,6 +49,11 @@ README.md
 
 The code separates the CLI, validation, order orchestration, simulated exchange client, and logging. The client is intentionally a mock so the project can be run and tested without API credentials or financial risk. It does not implement authentication, exchange filters, balances, order lifecycle polling, persistence, or live execution.
 
+
+## License
+
+This project's source code is released under the MIT License. The simulated exchange client does not connect to an exchange or execute real orders.
+
 ## Skills demonstrated
 
 Python, object-oriented programming, command-line applications, input validation, modular design, logging, and unit testing.
